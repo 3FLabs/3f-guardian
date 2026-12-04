@@ -9,7 +9,7 @@
     "brace-expansion": "5.0.8",
     "elysia": "1.4.30",
     "tar": "7.5.19",
-    "ws": "8.21.1"
+    "ws": "8.23.1"
   },
   "scripts": {
     "build": "bun run --cwd packages/guardian build && bun run --cwd packages/guardian-defaults build && bun run --cwd packages/guardian-coordinator build",
